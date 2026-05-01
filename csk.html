@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSK Fan Zone</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#041c32;
+      color:white;
+    }
+
+    header{
+      background:linear-gradient(90deg,#ffcc00,#f5b700);
+      color:#041c32;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:18px;
+      font-weight:bold;
+    }
+
+    .hero{
+      height:350px;
+      background:url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e')
+      center/cover no-repeat;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.6);
+      padding:30px;
+      border-radius:15px;
+    }
+
+    .hero h2{
+      font-size:45px;
+      color:#ffcc00;
+    }
+
+    .hero p{
+      margin-top:10px;
+      font-size:20px;
+    }
+
+    .section-title{
+      text-align:center;
+      margin:40px 0 20px;
+      font-size:35px;
+      color:#ffcc00;
+    }
+
+    .players-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      padding:20px;
+    }
+
+    .player-card{
+      background:#062b4f;
+      border:2px solid #ffcc00;
+      border-radius:15px;
+      padding:20px;
+      transition:0.3s;
+      box-shadow:0 0 10px rgba(255,204,0,0.4);
+    }
+
+    .player-card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 20px rgba(255,204,0,0.8);
+    }
+
+    .player-card h3{
+      color:#ffcc00;
+      margin-bottom:10px;
+    }
+
+    .player-card p{
+      margin:6px 0;
+      font-size:15px;
+    }
+
+    .overview{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+      padding:30px;
+    }
+
+    .overview-box{
+      background:#062b4f;
+      border:2px solid #ffcc00;
+      padding:20px;
+      width:250px;
+      border-radius:15px;
+      text-align:center;
+    }
+
+    .overview-box h3{
+      color:#ffcc00;
+      margin-bottom:10px;
+    }
+
+    footer{
+      background:#02111f;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+      border-top:2px solid #ffcc00;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      padding:10px 20px;
+      background:#ffcc00;
+      color:#041c32;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      background:white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Chennai Super Kings Fan Zone</h1>
+    <p>Whistle Podu! 💛</p>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Welcome to CSK Fan Page</h2>
+      <p>The Pride of Chennai - IPL Champions</p>
+      <a href="#players" class="btn">View Squad</a>
+    </div>
+  </section>
+
+  <!-- TEAM OVERVIEW -->
+  <h2 class="section-title">Team Overview</h2>
+
+  <section class="overview">
+    <div class="overview-box">
+      <h3>Captain</h3>
+      <p>Ruturaj Gaikwad</p>
+    </div>
+
+    <div class="overview-box">
+      <h3>Coach</h3>
+      <p>Stephen Fleming</p>
+    </div>
+
+    <div class="overview-box">
+      <h3>Home Ground</h3>
+      <p>M. A. Chidambaram Stadium</p>
+    </div>
+
+    <div class="overview-box">
+      <h3>Total Players</h3>
+      <p>25 Players</p>
+    </div>
+  </section>
+
+  <!-- WICKETKEEPERS -->
+  <section id="players">
+    <h2 class="section-title">Wicketkeepers</h2>
+
+    <div class="players-container">
+
+      <div class="player-card">
+        <h3>MS Dhoni</h3>
+        <p><strong>Country:</strong> India</p>
+        <p><strong>Role:</strong> Best Finisher</p>
+        <p><strong>Style:</strong> Hits Fast Bowlers</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Sanju Samson</h3>
+        <p><strong>Country:</strong> India</p>
+        <p><strong>Role:</strong> Aggressive Batter</p>
+        <p><strong>Style:</strong> Hits Fast & Medium Bowlers</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Kartik Sharma</h3>
+        <p><strong>Country:</strong> India</p>
+        <p><strong>Role:</strong> Finisher</p>
+        <p><strong>Style:</strong> Hits Fast & Spin Bowlers</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Urvil Patel</h3>
+        <p><strong>Country:</strong> India</p>
+        <p><strong>Role:</strong> Top Batter</p>
+        <p><strong>Style:</strong> Hits Fast & Spin Bowlers</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BATTERS -->
+  <section>
+    <h2 class="section-title">Batters</h2>
+
+    <div class="players-container">
+
+      <div class="player-card">
+        <h3>Ruturaj Gaikwad</h3>
+        <p><strong>Country:</strong> India</p>
+        <p><strong>Role:</strong> Captain</p>
+        <p><strong>Style:</strong> Hits Fast & Spin Bowlers</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Dewald Brevis</h3>
+        <p><strong>Country:</strong> South Africa</p>
+        <p><strong>Role:</strong> Explosive Batter</p>
+        <p><strong>Style:</strong> Power Hitter & Great Fielder</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Ayush Mhatre</h3>
+        <p><strong>Country:</strong> India</p>
+        <p><strong>Role:</strong> U-19 Captain</p>
+        <p><strong>Style:</strong> Young Talent</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Sarfaraz Khan</h3>
+        <p><strong>Country:</strong> India</p>
+        <p><strong>Role:</strong> Middle Order Batter</p>
+        <p><strong>Style:</strong> Reliable Player</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ALL-ROUNDERS -->
+  <section>
+    <h2 class="section-title">All-Rounders</h2>
+
+    <div class="players-container">
+
+      <div class="player-card">
+        <h3>Shivam Dube</h3>
+        <p><strong>Country:</strong> India</p>
+        <p><strong>Role:</strong> Power Hitter</p>
+        <p><strong>Style:</strong> Destroys Spin Bowling</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Jamie Overton</h3>
+        <p><strong>Country:</strong> England</p>
+        <p><strong>Role:</strong> All-Rounder</p>
+        <p><strong>Style:</strong> Fast & Spin Support</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Matthew Short</h3>
+        <p><strong>Country:</strong> Australia</p>
+        <p><strong>Role:</strong> Spin Bowling All-Rounder</p>
+        <p><strong>Style:</strong> Useful Batter</p>
+      </div>
+
+      <div class="player-card">
+        <h3>Zak Foulkes</h3>
+        <p><strong>Country:</strong> New Zealand</p>
+        <p><strong>Role:</strong> Fast Bowler</p>
+        <p><strong>Style:</strong> Death Overs Specialist</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h2>CSK Fan Zone 💛</h2>
+    <p>Made for Chennai Super Kings Fans</p>
+  </footer>
+
+</body>
+</html>
